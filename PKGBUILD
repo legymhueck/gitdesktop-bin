@@ -1,6 +1,6 @@
 # Maintainer: MicLeh <micleh at proton dot me>
 pkgname=gitdesktop-bin
-pkgver=0.8.0
+pkgver=0.18.0
 pkgrel=1
 pkgdesc="AI-native, keyboard-first Git desktop client (Tauri-based)"
 arch=('x86_64')
@@ -15,7 +15,7 @@ provides=('gitdesktop')
 conflicts=('gitdesktop')
 options=(!strip !debug)
 source=("GitDesktop_${pkgver}_amd64.deb::https://github.com/theBGuy/GitDesktop/releases/download/v${pkgver}/GitDesktop_${pkgver}_amd64.deb")
-sha256sums=('93364f6621c45c32eb36b834fa8025e887c4a4c5aee59a4967e4e433393c9172')
+sha256sums=('08dc0d1733460a00db03ad4acd8aa347f99c4855b15aa72ab9cd14a836e6adce')
 
 prepare() {
     ar x "GitDesktop_${pkgver}_amd64.deb"
